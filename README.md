@@ -1,14 +1,10 @@
 # Hello there 👋
 
-![awa](https://moegirl.uk/images/f/f9/%E5%85%AD%E8%8A%B1%E8%BD%AC%E6%89%8B%E6%8C%87.gif)
+### Hi, I'm **ChuiShuiMingYue (吹水明月)!** ✨    
 
-### Hi, I'm **ChuiShuiMingYue (吹水明月)!** ✨  
-
-> *“Stay hungry, stay foolish.”* – Steve Jobs  
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ChuiShui233&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=ChuiShui233&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github)
 
 ## 吹水交流群：1056789610
-
-<img align="right" alt="GIF" src="https://github.com/VatanaChhorn/VatanaChhorn/blob/master/image_processing20200107-3552-13pkkb4.gif" width="400" height="300" />
 
 ---
 
